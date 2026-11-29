@@ -501,7 +501,8 @@
     "topic": "History of the Taj Mahal",
     "minutes": 5,
     "language": "English",
-    "done": false
+    "done": true,
+    "done_at": "2026-11-29T17:06:52.819454"
   },
   {
     "topic": "ताजमहल का इतिहास",
