@@ -627,7 +627,8 @@
     "topic": "The psychology of habits",
     "minutes": 5,
     "language": "English",
-    "done": false
+    "done": true,
+    "done_at": "2026-12-09T23:38:39.335024"
   },
   {
     "topic": "आदतों का मनोविज्ञान",
